@@ -37,7 +37,7 @@
   Learn more about the development process <a href='https://github.com/ALifeLivedFully/DaniMorrison.com'>Here</a>, or <a href='https://danimorrison.com/'>Visit the website directly.</a></p>  
 <br/>  
 <p align="center"><b>
-2. <a href='https://www.ALifeLivedFully.com/'>Notes site</a></b></p> 
+2. <a href='https://notes.danimorrison.com/'>Notes site</a></b></p> 
 <p align="center">My public facing notes - Working to open source my knowledge, beliefs, assumptions, and more. 
   <br/>
   Learn more about the idea <a href='https://github.com/ALifeLivedFully/Notes.DaniMorrison.com'>Here</a>, or <a href='https://notes.danimorrison.com/'>Visit the website directly.</a></p>  
