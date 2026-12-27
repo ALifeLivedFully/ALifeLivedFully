@@ -31,16 +31,22 @@
 
 <h2 align="center">My Projects:</h2>
 <p align="center"><b>
-1. <a href='https://www.ALifeLivedFully.com/'>ALifeLivedFully Website</a></b></p> 
-<p align="center">My personal website and the future central hub of my online presence. 
+1. <a href='https://danimorrison.com/'>Personal site</a></b></p> 
+<p align="center">My personal website and the central hub of my online presence. 
   <br/>
-  Learn more about the development process <a href='https://github.com/ALifeLivedFully-Domain'>Here</a>, or <a href='https://www.ALifeLivedFully.com/'>Visit the website directly.</a></p>  
+  Learn more about the development process <a href='https://github.com/ALifeLivedFully/DaniMorrison.com'>Here</a>, or <a href='https://danimorrison.com/'>Visit the website directly.</a></p>  
 <br/>  
 <p align="center"><b>
+2. <a href='https://www.ALifeLivedFully.com/'>Notes site</a></b></p> 
+<p align="center">My public facing notes - Working to open source my knowledge, beliefs, assumptions, and more. 
+  <br/>
+  Learn more about the idea <a href='https://github.com/ALifeLivedFully/Notes.DaniMorrison.com'>Here</a>, or <a href='https://notes.danimorrison.com/'>Visit the website directly.</a></p>  
+<br/>  
+<!-- <p align="center"><b>
 2. <a href='https://www.Github.com/ALifeLivedFully/'>Automated Video Production</a></b></p> 
 <p align="center">This project takes 4 videos as input: intro, outro, main content, and ad. It then exports your videos as a single video with your videos in order: intro, part one, ad, part two, and outro.
 </p>
-<br/>
+<br/> -->
 
 <!--
 
@@ -63,6 +69,9 @@
 <h2 align="center">My latest experiments:</h2>
 <p align="center"><b>1. <a href="https://live-term-alifelivedfully.vercel.app/">Live-Terminal</a></b></p>  
 <p align="center">A minimal terminal styled website, powered by Next.js. Code stored on <a href="https://github.com/ALifeLivedFully/LiveTerm">Github</a> and automatically deployed to <a href="https://live-term-alifelivedfully.vercel.app/">Vercel</a></p>  
+<br/>
+<p align="center"><b>2. <a href="https://github.com/ALifeLivedFully/laya-nixos">Laya-nixos</a></b></p>  
+<p align="center">CPU-first Nix flake packaging for Laya 0.6.0 and its HTTP decision server.</p>  
 <br/>
 
 
@@ -219,7 +228,9 @@ f3uaap26bmQWCgUlRfHKDRUfE91dZC80nA==
 </details>
 
 
-[website]: https://ALifeLivedFully.com
+<!-- [website]: https://ALifeLivedFully.com -->
+[website]: https://DaniMorrison.com/
+[Notes]: https://Notes.DaniMorrison.com/
 [links]: https://Links.ALifeLivedFully.com
 [twitter]: https://twitter.com/ALifeLivedFully
 [youtube]: https://youtube.com/ALifeLivedFully
