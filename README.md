@@ -129,7 +129,7 @@
   <p>To ensure private communication check <a href='https://keybase.io/alifelivedfully'>my Keybase.io</a> for my identitiy proofs and to get <a href='https://keybase.io/alifelivedfully/pgp_keys.asc'>my current public pgp key</a>.</p>
   
 
-<pre><code>
+<!-- <pre><code> -->
 <!-- PERSONAL-PGP:START -->
 
 ```text
@@ -264,7 +264,7 @@ uwdPZGbu+6Ngpxj5QQyT+WI6iunBJ7qBG5Tokau/4rMHhRHRfrQ/LoDEOC64fs2i
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 <!-- PERSONAL-PGP:END -->
-</code></pre>
+<!-- </code></pre> -->
 
 </details>
 
