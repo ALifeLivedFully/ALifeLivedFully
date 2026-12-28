@@ -126,7 +126,7 @@
 
 <details>
   <summary>🔒PGP Public Key:</summary>
-  <p>To ensure private communication check <a href='https://keybase.io/alifelivedfully'>my Keybase.io</a> for my identitiy proofs and to get <a href='https://keybase.io/alifelivedfully/pgp_keys.asc'>my current public pgp key</a>.</p>
+    <p>The key below is kept up to date with <a href='https://github.com/ALifeLivedFully/public-key-readme'>public-key-readme</a>; however, to ensure private communication, check <a href='https://keybase.io/alifelivedfully'>my Keybase.io</a> for my identity proofs and to get <a href='https://keybase.io/alifelivedfully/pgp_keys.asc'>my current public PGP key</a>.</p>
   
 
 <!-- <pre><code> -->
