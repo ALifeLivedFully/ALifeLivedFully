@@ -6,20 +6,22 @@ freeCodeCamp is a community of millions of people around the world who are learn
 - [My FreeCodeCamp Account](https://www.freecodecamp.org/alifelivedfully)
 - [My CodePen Account](https://codepen.io/alifelivedfully/)
 
-**Certifications Started:**
-- [x] [Responsive Web Design - New](#responsive-web-design)
-- [x] [Responsive Web Design - Legacy](#responsive-web-design)
-- [x] [Javascript Algorithms and Data Structures](#javascript-algorithms-and-data-structures)
-- [ ] [Front End Development Libraries](#front-end-development-libraries)
-- [ ] [Data Visualization](#data-visualization)
-- [ ] [Relational Database - Beta](#relational-database-beta)
-- [ ] [Back End Development and APIs](#back-end-development-and-apis)
-- [ ] [Quality Assurance](#quality-assurance)
-- [ ] [Scientific Computing with Python](#scientific-computing-with-python)
-- [ ] [Data Analysis with Python](#data-analysis-with-python)
-- [ ] [Information Security](#information-security)
-- [ ] [Machine Learning with Python](#machine-learning-with-python)
-- [ ] [Coding Interview Prep](#coding-interview-prep)
+**Certification tracker:**
+| name | started | finished | certificate |
+| :--- | :---: | :---: | :---: |
+| [Responsive Web Design - New](#responsive-web-design)                                    | ✅ | ✅ | [Responsive Web Design Certification](https://www.freecodecamp.org/certification/alifelivedfully/responsive-web-design) |
+| [Responsive Web Design - Legacy](#responsive-web-design)                                 | ✅ | ✅ | [Responsive Web Design Certification](https://www.freecodecamp.org/certification/alifelivedfully/responsive-web-design) |
+| [Javascript Algorithms and Data Structures](#javascript-algorithms-and-data-structures)  | ✅ | ❌ | N/A |
+| [Front End Development Libraries](#front-end-development-libraries)                      | ❌ | ❌ | N/A |
+| [Data Visualization](#data-visualization)                                                | ❌ | ❌ | N/A |
+| [Relational Database - Beta](#relational-database-beta)                                  | ❌ | ❌ | N/A |
+| [Back End Development and APIs](#back-end-development-and-apis)                          | ❌ | ❌ | N/A |
+| [Quality Assurance](#quality-assurance)                                                  | ❌ | ❌ | N/A |
+| [Scientific Computing with Python](#scientific-computing-with-python)                    | ❌ | ❌ | N/A |
+| [Data Analysis with Python](#data-analysis-with-python)                                  | ❌ | ❌ | N/A |
+| [Information Security](#information-security)                                            | ❌ | ❌ | N/A |
+| [Machine Learning with Python](#machine-learning-with-python)                            | ❌ | ❌ | N/A |
+| [Coding Interview Prep](#coding-interview-prep)                                          | ❌ | ❌ | N/A |
 
 ---
 
