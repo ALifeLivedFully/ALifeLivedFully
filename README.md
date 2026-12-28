@@ -105,7 +105,7 @@
 <!-- <p align="center"> </p> -->
   
 <details>
-  <summary>Recent Videos:</summary>
+  <summary>🎥 Recent Videos:</summary>
 <!-- YOUTUBE-POST-LIST:START -->
 
 <!-- YOUTUBE-POST-LIST:END -->
@@ -113,13 +113,13 @@
 </details>
 
 <details>
-  <summary>Recent Podcasts:</summary>  
+  <summary>🎙️ Recent Podcasts:</summary>  
 <!-- PODCAST-POST-LIST:START --><a href='https://podcasters.spotify.com/pod/show/alifelivedfully/episodes/Coming-soon-e1je4qa'>Coming soon...</a> <br><a href='https://podcasters.spotify.com/pod/show/alifelivedfully/episodes/ep-e1je51b'>ALifeLivedFully &lpar;Trailer&rpar;</a> <br><!-- PODCAST-POST-LIST:END -->
 <a href='https://anchor.fm/alifelivedfully/'>See More Here...</a>
 </details>
 
 <details>
-  <summary>Recent Blog Posts:</summary>
+  <summary>📝 Recent Blog Posts:</summary>
 <!-- BLOG-POST-LIST:START --><a href='http://danimorrison.com/posts/family-tree/'>My Family Tree Research</a> </br><a href='http://danimorrison.com/posts/trip-to-miami/'>Trip to Miami</a> </br><a href='http://danimorrison.com/posts/trip-to-europe/'>Trip to Europe</a> </br><a href='http://danimorrison.com/posts/teaching-myself-firearms-coming-from-a-liberal-home/'>Teaching myself firearms coming from a liberal home</a> </br><a href='http://danimorrison.com/posts/family-politics-maga-vs-blue/'>One side of my family is maga, the other is vote blue no matter who</a> </br><!-- BLOG-POST-LIST:END -->
 <a href='https://alifelivedfully.medium.com/'>See More Here...</a>
 </details>
