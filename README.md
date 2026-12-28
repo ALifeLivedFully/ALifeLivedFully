@@ -120,9 +120,7 @@
 
 <details>
   <summary>Recent Blog Posts:</summary>
-<!-- BLOG-POST-LIST:START -->
-  
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START --><a href='http://danimorrison.com/posts/family-tree/'>My Family Tree Research</a> </br><a href='http://danimorrison.com/posts/trip-to-miami/'>Trip to Miami</a> </br><a href='http://danimorrison.com/posts/trip-to-europe/'>Trip to Europe</a> </br><a href='http://danimorrison.com/posts/teaching-myself-firearms-coming-from-a-liberal-home/'>Teaching myself firearms coming from a liberal home</a> </br><a href='http://danimorrison.com/posts/family-politics-maga-vs-blue/'>One side of my family is maga, the other is vote blue no matter who</a> </br><!-- BLOG-POST-LIST:END -->
 <a href='https://alifelivedfully.medium.com/'>See More Here...</a>
 </details>
 
