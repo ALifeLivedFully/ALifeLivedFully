@@ -1,0 +1,24 @@
+name: Update public keys
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # Runs every day at midnight UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-keys:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Update personal PGP key
+        uses: ALifeLivedFully/public-key-readme
+        with:
+          key_url: https://keybase.io/alifelivedfully/pgp_keys.asc
+          key_type: pgp
+          start_marker: '<!-- PERSONAL-PGP:START -->'
+          end_marker: '<!-- PERSONAL-PGP:END -->'
